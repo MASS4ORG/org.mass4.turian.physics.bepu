@@ -11,7 +11,7 @@ permissions:
 
 jobs:
   brick:
-    uses: MASS4ORG/brick-workflows/.github/workflows/verify.yml@v1
+    uses: MASS4ORG/brick-workflows/.github/workflows/verify.yml@v2
     with:
       source-tests: Brick~/Tests/Turian.Physics.Bepu.Tests/Turian.Physics.Bepu.Tests.csproj
       source-test-dependency: >-
