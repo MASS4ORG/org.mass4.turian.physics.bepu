@@ -7,6 +7,15 @@
   "license": "MPL-2.0",
   "categories": ["turian:simulation"],
   "keywords": ["physics", "bepu"],
+  "presentation": {
+    "images": [
+      { "path": "cover.png", "caption": "3D Physics: Rigid bodies, colliders, joints and raycasts" },
+      { "path": "screenshot-1.png", "caption": "Box pile: a thousand boxes dropped onto the ground" },
+      { "path": "screenshot-2.png", "caption": "Box rain: boxes pouring onto a square floor" },
+      { "path": "screenshot-3.png", "caption": "Tower shooter: a brick tower and a pyramid" },
+      { "path": "screenshot-4.png", "caption": "Materials: bounce and friction on spheres and a ramp" }
+    ]
+  },
   "dependencies": {
     "org.mass4.turian.physics": "^1.0.0"
   },
